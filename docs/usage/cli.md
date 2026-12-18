@@ -908,10 +908,10 @@ bin/uc registered_model update \
 ```
 
 1. `full_name`: The full name of the model, which is a concatenation of the catalog name, schema name, and model name separated by dots (e.g., `catalog_name.schema_name.model_name`).
-2. `new_name`: _\[Optional\]_ The new name of the volume.
-3. `comment`: _\[Optional\]_ The description of the function.
+2. `new_name`: _\[Optional\]_ The new name of the registered model.
+3. `comment`: _\[Optional\]_ The description of the registered model.
 
-Read more in the [Models](models.md) documentatino.
+Read more in the [Models](models.md) documentation.
 
 ## CLI Server Configuration
 
