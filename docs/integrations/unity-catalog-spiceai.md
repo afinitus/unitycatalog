@@ -90,7 +90,7 @@ Once the `spicepod.yml` is configured, start the Spice runtime:
 spice run
 ```
 
-In a seperate terminal, run the Spice SQL REPL:
+In a separate terminal, run the Spice SQL REPL:
 
 ```sh
 spice sql
