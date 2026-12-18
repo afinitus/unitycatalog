@@ -412,7 +412,7 @@ bin/uc schema create \
   --catalog <catalog> \ # (1)
   --name <name> \ # (2)
   [--comment <comment>] \ # (3)
-  [--properties <properties>] # (4)
+  [--properties <properties>] \ # (4)
   [--storage_root <storage-root>] # (5)
 ```
 
@@ -433,7 +433,7 @@ Here's an example:
 bin/uc schema create \
   --catalog my_catalog \
   --name my_schema \
-  --comment "My Schema"
+  --comment "My Schema" \
   --properties '{"key1": "value1", "key2": "value2"}'
 ```
 
