@@ -797,7 +797,7 @@ bin/uc function create \
   --data_type <data_type> \ # (3)
   --def <definition> \ # (4)
   [--comment <comment>] \ # (5)
-  [--language <language>] # 6)
+  [--language <language>] # (6)
 ```
 
 1. `full_name`: The full name of the function, which is a concatenation of the catalog name, schema name, and function
