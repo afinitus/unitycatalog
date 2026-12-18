@@ -143,7 +143,7 @@ Now that the function exists within the Catalog and Schema that we defined, we c
 
 ### Create a UCFunctionToolkit instance
 
-[DSPy Tools](https://dspy-docs.vercel.app/docs/reference/dspy.adapters.Tool) are callable external functions that GenAI applications (called by
+[DSPy Tools](https://dspy.ai/api/primitives/Tool/) are callable external functions that GenAI applications (called by
 an LLM), which are exposed with a UC interface through the use of the `unitycatalog.ai.dspy` package via the `UCFunctionToolkit` API.
 
 ```python
