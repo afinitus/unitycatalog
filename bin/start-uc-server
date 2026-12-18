@@ -95,7 +95,7 @@ run_in_source_code() {
   fi
 
   SERVER_CLASSPATH_FILE="$SERVER_TARGET_DIR/classpath"
-  if [ -z "$SERVER_CLASSPATH_FILE" ]; then
+  if [ ! -f "$SERVER_CLASSPATH_FILE" ]; then
       echo "No classpath file found in the target directory '$SERVER_TARGET_DIR'."
       generate_jar
   fi
